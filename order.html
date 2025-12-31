@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BuySmart | Checkout</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">BuySmart</div>
+    </header>
+
+    <section class="order-section">
+        <h2>Order Details</h2>
+
+        <form action="success.html">
+
+            <label>Full Name</label><br>
+            <input type="text" required><br><br>
+
+            <label>Mobile Number</label><br>
+            <input type="number" required><br><br>
+
+            <label>Delivery Address</label><br>
+            <textarea required></textarea><br><br>
+
+            <label>Mode of Payment</label><br>
+
+            <input type="radio" name="payment" required>
+            <label>Cash on Delivery</label><br>
+
+            <input type="radio" name="payment">
+            <label>UPI</label><br>
+
+            <input type="radio" name="payment">
+            <label>Debit / Credit Card</label><br><br>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <footer>
+        © 2025 BuySmart
+    </footer>
+
+</body>
+
+</html>

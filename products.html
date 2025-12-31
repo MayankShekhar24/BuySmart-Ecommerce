@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BuySmart | Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">BuySmart</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <section class="products-section">
+
+        <div class="filter-bar">
+            <input type="text" id="searchInput" placeholder="Search product">
+
+            <select id="categoryFilter">
+                <option value="All">All</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Accessories">Accessories</option>
+            </select>
+        </div>
+
+        <div id="productList" class="product-list"></div>
+
+    </section>
+
+    <footer>
+        © 2025 BuySmart
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/products.js"></script>
+
+</body>
+
+</html>
